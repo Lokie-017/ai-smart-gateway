@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "question": "Calculate 25% of 800",
+    "expected_action": "calculator",
+    "expected_answer": "200"
+  },
+  {
+    "id": 2,
+    "question": "What is 150 + 250?",
+    "expected_action": "calculator",
+    "expected_answer": "400"
+  },
+  {
+    "id": 3,
+    "question": "Calculate 500 minus 125",
+    "expected_action": "calculator",
+    "expected_answer": "375"
+  },
+  {
+    "id": 4,
+    "question": "What is 12 multiplied by 15?",
+    "expected_action": "calculator",
+    "expected_answer": "180"
+  },
+  {
+    "id": 5,
+    "question": "Calculate 1000 divided by 4",
+    "expected_action": "calculator",
+    "expected_answer": "250"
+  },
+  {
+    "id": 6,
+    "question": "What is 15% of 200?",
+    "expected_action": "calculator",
+    "expected_answer": "30"
+  },
+  {
+    "id": 7,
+    "question": "Calculate (50 * 4) / 2",
+    "expected_action": "calculator",
+    "expected_answer": "100"
+  },
+  {
+    "id": 8,
+    "question": "What is 75 + 125 + 300?",
+    "expected_action": "calculator",
+    "expected_answer": "500"
+  },
+  {
+    "id": 9,
+    "question": "Calculate 20% of 1500",
+    "expected_action": "calculator",
+    "expected_answer": "300"
+  },
+  {
+    "id": 10,
+    "question": "What is 900 divided by 3?",
+    "expected_action": "calculator",
+    "expected_answer": "300"
+  },
+  {
+    "id": 11,
+    "question": "What is Python?",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "programming language"
+  },
+  {
+    "id": 12,
+    "question": "Explain FastAPI",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "web framework"
+  },
+  {
+    "id": 13,
+    "question": "What does LLM mean?",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "Large Language Model"
+  },
+  {
+    "id": 14,
+    "question": "Explain LLMOps",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "monitor"
+  },
+  {
+    "id": 15,
+    "question": "What is an AI agent?",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "tools"
+  },
+  {
+    "id": 16,
+    "question": "What is an API?",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "applications"
+  },
+  {
+    "id": 17,
+    "question": "Explain machine learning",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "data"
+  },
+  {
+    "id": 18,
+    "question": "Tell me about Python programming",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "programming language"
+  },
+  {
+    "id": 19,
+    "question": "What is the purpose of FastAPI?",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "APIs"
+  },
+  {
+    "id": 20,
+    "question": "Define Large Language Model",
+    "expected_action": "knowledge_lookup",
+    "expected_answer": "language"
+  }
+]

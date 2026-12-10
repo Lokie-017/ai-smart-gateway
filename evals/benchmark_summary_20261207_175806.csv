@@ -1,0 +1,4 @@
+Strategy,Accuracy (%),Passed,Failed,Total Cost (USD),Total Tokens
+Cheap Only,85.0,17,3,0.00840457,9782
+Strong Only,85.0,17,3,0.026169,9392
+Smart Router,85.0,17,3,0.01107235,10207
